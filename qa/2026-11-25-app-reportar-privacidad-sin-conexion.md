@@ -31,7 +31,7 @@ Resultado: ✅ pasa · ⚠️ pasa con observación · ❌ falla
 | 8 | Sin conexión: la única petición fallida es la de tormentas, esperada al no haber red | ✅ |
 
 ## Hallazgos
-- **QA-03 (baja, texto):** la confirmación repite «Gracias» dos veces seguidas: título «¡Gracias por avisar!» y
+- **QA-03** ([#9](https://github.com/eliberiosoft/weather-project/issues/9)) **(baja, texto):** la confirmación repite «Gracias» dos veces seguidas: título «¡Gracias por avisar!» y
   debajo «Gracias. Vamos a revisar tu reporte; mientras tanto solo lo ves tú.» Sugerencia: «Vamos a revisar tu
   reporte; mientras tanto solo lo ves tú.» Captura: `app-flujo-reporte-07-enviado`.
 

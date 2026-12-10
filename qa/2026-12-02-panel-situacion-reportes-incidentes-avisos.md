@@ -34,7 +34,7 @@ Resultado: ✅ pasa · ⚠️ pasa con observación · ❌ falla
   entorno de prueba (API recién levantada). No es un error.
 
 ## Hallazgos
-- **QA-04 (baja, accesibilidad):** las casillas de verificación del panel miden **20 × 20 px** (`size-5`), por debajo
+- **QA-04** ([#10](https://github.com/eliberiosoft/weather-project/issues/10)) **(baja, accesibilidad):** las casillas de verificación del panel miden **20 × 20 px** (`size-5`), por debajo
   del mínimo de 24 × 24 px de WCAG 2.2 (criterio 2.5.8). Se ven en Reportes («Seleccionar: …» de cada reporte y
   «Seleccionar los N de esta página»), Dispositivos, Reglas, Ajustes y Usuarios. En el celular cuesta acertarles
   con el dedo. Sugerencia: subirlas a `size-6` o agrandar el área que se puede tocar.

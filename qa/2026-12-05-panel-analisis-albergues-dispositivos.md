@@ -29,7 +29,7 @@ Resultado: ✅ pasa · ⚠️ pasa con observación · ❌ falla
 | 6 | Dispositivos: totales (activos hoy, 7 y 30 días, con notificaciones, instalada como app) y tabla | ✅ | ✅ |
 
 ## Hallazgos
-- **QA-01 (media, diseño en celular):** en celular, **Análisis se sale de la pantalla**: la página queda
+- **QA-01** ([#11](https://github.com/eliberiosoft/weather-project/issues/11)) **(media, diseño en celular):** en celular, **Análisis se sale de la pantalla**: la página queda
   **306 px más ancha** que el teléfono (390 px). El selector de período, la segunda columna de fichas y el mapa
   de calor quedan cortados a la derecha y hay que mover la página de lado.
   - **Cómo reproducir:** entrar al panel como superadministrador en un celular (390 px), ir a otra pestaña
@@ -38,7 +38,7 @@ Resultado: ✅ pasa · ⚠️ pasa con observación · ❌ falla
     al quitarle ese ancho mínimo el desborde baja a 0. La grilla que la contiene crece con ella en vez de
     dejar que la tabla se desplace dentro de su ficha.
   - Captura: `panel-celular-super-06-analisis`.
-- **QA-02 (baja, error de consola):** al abrir Análisis aparece la excepción
+- **QA-02** ([#12](https://github.com/eliberiosoft/weather-project/issues/12)) **(baja, error de consola):** al abrir Análisis aparece la excepción
   `Cannot read properties of null (reading 'getSize')`, en celular y computadora.
   - **Causa probable:** `leaflet.heat` deja un redibujo pendiente (`requestAnimationFrame`) y, si el mapa de calor
     se desmonta en ese momento, el redibujo corre con el mapa ya quitado. En desarrollo pasa siempre por el doble
