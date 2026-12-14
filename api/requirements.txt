@@ -3,7 +3,7 @@
 
 # PostgreSQL (obligatorio, spec 016). [binary] trae libpq ya compilada: la imagen slim no necesita compilar nada.
 psycopg[binary]==3.3.8
-psycopg-pool==3.3.3
+psycopg-pool==3.3.4
 
 # Caché compartida de datos de terceros (spec 020: tormentas). Obligatorio en Docker (servicio `redis`); sin REDIS_URL
 # o si Redis no responde, la API usa la memoria del proceso y sigue funcionando.
